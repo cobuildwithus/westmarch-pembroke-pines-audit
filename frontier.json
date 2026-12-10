@@ -1,0 +1,12 @@
+{
+  "slug": "pembroke-pines-audit",
+  "nodeId": "pembroke-pines-audit",
+  "title": "Pembroke Pines spending audit",
+  "shortLabel": "Pembroke Pines audit",
+  "question": "Where does Pembroke Pines's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-pembroke-pines-audit",
+  "benchmarkToolsSha": null
+}
